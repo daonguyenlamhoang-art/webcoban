@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Môn Học</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="khungDangNhap" class="container khung-dang-nhap">
+        <h1>ĐĂNG NHẬP</h1>
+        <label>Tên đăng nhập:</label>
+        <input type="text" id="tenDangNhap" placeholder="Nhập tên đăng nhập">
+        <label>Mật khẩu:</label>
+        <input type="password" id="matKhau" placeholder="Nhập mật khẩu">
+        <div class="nhom-nut">
+            <button class="btn-them" onclick="dangNhap()">Đăng nhập</button>
+        </div>
+        <p id="thongBaoDangNhap"></p>
+        <p class="goi-y">Tài khoản mẫu: admin/123456 hoặc sinhvien/123456</p>
+    </div>
+    <div id="khungChinh" class="container" style="display: none;">
+        <div class="thanhNguoiDung">
+            <span id="tenNguoiDung">Xin chào</span>
+            <button class="btn-thoat" onclick="dangXuat()">Thoát</button>
+        </div>
+        <h1>QUẢN LÝ MÔN HỌC</h1>
+        <div class="khungForm">
+            <h2 id="tieuDeForm">Thêm môn học mới</h2>
+            <label>Mã môn học:</label>
+            <input type="text" id="maMon" placeholder="VD: IT004">
+            <label>Tên môn học:</label>
+            <input type="text" id="tenMon" placeholder="VD: API">
+            <label>Số tín chỉ:</label>
+            <input type="number" id="soTinChi" placeholder="VD: 3">
+            <label>Giảng viên:</label>
+            <input type="text" id="giangVien" placeholder="VD: D">
+            <div class="nhom-nut">
+                <button id="btnLuu" class="btn-them" onclick="luuMonHoc()">Thêm môn học</button>
+                <button id="btnHuy" class="btn-huy" onclick="huySua()" style="display: none;">Hủy sửa</button>
+            </div>
+            <p id="thongBao"></p>
+        </div>
+        <h2>Danh sách môn học</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Mã môn</th>
+                    <th>Tên môn học</th>
+                    <th>Số tín chỉ</th>
+                    <th>Giảng viên</th>
+                    <th>Chức năng</th>
+                </tr>
+            </thead>
+            <tbody id="danhSachMonHoc"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
